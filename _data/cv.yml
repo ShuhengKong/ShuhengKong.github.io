@@ -1,0 +1,122 @@
+# Shown at /cv/. Source: CV_2026.pdf.
+# A full example with every section type is in _demo/_data/cv.yml
+cv:
+  name: Shuheng Kong
+  label: Ph.D. Student in Biostatistics
+  email: skong@uab.edu
+  location: Birmingham, Alabama
+
+  sections:
+    Education:
+      - institution: University of Alabama at Birmingham School of Public Health
+        location: Birmingham, AL
+        area: Biostatistics
+        studyType: Doctor of Philosophy (Ph.D.)
+        date: "2031"
+        highlights:
+          - Expected 2031
+
+      - institution: University of Minnesota School of Public Health
+        location: Minneapolis, MN
+        area: Biostatistics
+        studyType: Master of Science
+        date: "2026"
+
+      - institution: Case Western Reserve University
+        location: Cleveland, OH
+        area: Applied Mathematics
+        studyType: Bachelor of Science
+        date: "2024"
+        highlights:
+          - "Minors: Computer Science and Biology"
+
+    Experience:
+      - company: University of Minnesota School of Public Health
+        position: "Research Assistant (Mentor: Dr. Wei Pan)"
+        location: Minneapolis, MN
+        start_date: 2025-05
+        end_date: 2026-08
+        summary: Gene Prioritization for Alzheimer's Disease Using GWAS Summary Statistics
+        highlights:
+          - Reproduced findings from a published gene prioritization framework to validate analytical reproducibility and robustness
+          - Computed linkage disequilibrium (LD) regions from IGAP GWAS summary statistics and performed fine-mapping using FINEMAP and LDstore2 to identify Alzheimer's disease-associated genomic loci
+          - Applied the model to IGAP GWAS summary statistics to prioritize candidate genes implicated in Alzheimer's disease
+          - Enhanced predictive performance by integrating additional predictive variables and trained updated models on UK Biobank genotype and phenotype data to evaluate cross-trait generalizability
+          - Assessed model validity and transferability using independent Alzheimer's disease datasets from UK Biobank, FinnGen, and IGAP
+
+      - company: University of Minnesota School of Public Health
+        position: "Research Assistant (Mentor: Dr. Jue Hou)"
+        location: Minneapolis, MN
+        start_date: 2024-09
+        end_date: 2026-08
+        summary: R Package Development for Average Treatment Effect Estimation
+        highlights:
+          - Developed the R package [SMMAL](https://CRAN.R-project.org/package=SMMAL) for estimation of average treatment effects (ATEs) in high-dimensional data settings
+          - Implemented core statistical functions, optimized computational performance, and ensured compatibility with standard R workflows
+          - Designed and conducted simulation studies to benchmark model performance against established statistical methods
+          - Managed the package submission and revision process through successful publication on CRAN
+
+      - company: Case Western Reserve University
+        position: "Research Assistant (Mentor: Dr. Liangliang Zhang)"
+        location: Cleveland, OH
+        start_date: 2023-11
+        end_date: 2024-08
+        summary: Metagenomic Analysis in Microbiome Research and Cancer Association
+        highlights:
+          - Conducted literature reviews and analyzed advances in metagenomic sequence analysis within microbiome research
+          - Evaluated potential associations between microbiome composition and human cancer risk and progression
+          - Designed and conducted simulation studies for exploratory evaluation of a novel permutation-based statistical methodology
+
+      - company: Yingfeng Pharmaceutical Technology
+        position: Pharmaceutical Research Intern
+        location: Nanjing, China
+        start_date: 2024-05
+        end_date: 2024-08
+        highlights:
+          - Drafted statistical analysis plans (SAPs) for clinical trials, detailing statistical methodologies, data handling procedures, and analysis strategies in accordance with regulatory guidelines
+          - Conducted quantitative pharmacological analyses using PK/PD models in Phoenix WinNonlin
+
+      - company: Case Western Reserve University
+        position: Peer Tutor
+        location: Cleveland, OH
+        start_date: 2023-11
+        end_date: 2024-05
+        highlights:
+          - Led and instructed more than 10 classes in mathematics, statistics, and physics, providing individualized support to students with diverse academic backgrounds
+          - Developed and delivered lesson plans that translated complex quantitative concepts into accessible and practical explanations
+
+      - company: Case Western Reserve University
+        position: Teaching Assistant for MATH 304
+        location: Cleveland, OH
+        start_date: 2022-09
+        end_date: 2023-05
+        highlights:
+          - Conducted office hours to support students in mathematical terminology, logical reasoning, and rigorous proof writing
+          - Supervised examinations and assisted with exam administration
+
+    Awards:
+      - title: DataFest 2024 Best Visualization Award
+        date: "2024"
+      - title: Dean's Honors List, Fall 2022
+        date: "2022"
+        awarder: Case Western Reserve University
+
+    Additional Education:
+      - bullet: Southeast Center for Mathematics and Biology Workshop, Georgia Institute of Technology, Atlanta, GA (Summer 2023)
+      - bullet: Thematic Program on Rationality and Hyperbolicity, University of Notre Dame, Notre Dame, IN (Summer 2023)
+
+    Leadership:
+      - bullet: Orientation Leader, Case Western Reserve University (2023)
+      - bullet: Peer Note-Taker, Case Western Reserve University
+      - bullet: Faculty Senate Committee Member, Committee on Undergraduate Education and Committee on University Libraries, Case Western Reserve University
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: [R, Python, SAS, SQL, Java, MATLAB, Mathematica, LaTeX]
+      - name: Statistical genetics
+        icon: fa-solid fa-dna
+        keywords: [PLINK 2, FINEMAP, LDstore2]
+      - name: Other software
+        icon: fa-solid fa-laptop
+        keywords: [Phoenix WinNonlin, Microsoft Office]
