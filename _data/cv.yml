@@ -70,8 +70,8 @@ cv:
       - company: Yingfeng Pharmaceutical Technology
         position: Pharmaceutical Research Intern
         location: Nanjing, China
-        start_date: 2024-05
-        end_date: 2024-08
+        date: "2024"
+        summary: May 2024 – Aug. 2024
         highlights:
           - Drafted statistical analysis plans (SAPs) for clinical trials, detailing statistical methodologies, data handling procedures, and analysis strategies in accordance with regulatory guidelines
           - Conducted quantitative pharmacological analyses using PK/PD models in Phoenix WinNonlin
